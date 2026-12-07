@@ -1,40 +1,59 @@
-version: "v0.4"
-
-project:
-  license: CC-BY-NC-4.0
-  name: "Collatz Snowman Conjecture"
-  description: >-
-    Formalization of positive dyadic factorization,
-    source addressing, packet folding and
-    Templex One closure within TRYX MATHIC.
-  authors:
-    - "Virgil Lee Gattenby"
-  responsible_maintainers:
-    - "Virgil Lee Gattenby"
-
-classification:
-  arxiv: ["math.NT"]
-  msc2020: ["11B83"]
-
-sources:
-  - title: "Collatz Snowman Conjecture"
-    type: paper
-    relationship: formalizes
-    authors:
-      - "Virgil Lee Gattenby"
-
-status:
-  scope: >-
-    Formalized Number-and-Fold results.
-    Universal finite Collatz orbit termination
-    is not established by these declarations.
-
-automation:
-  methods:
-    - method: agent
-      models: ["ChatGPT"]
-      framework: "TRYX MATHIC"
-
-review:
-  status: "self-assessed"
-  notes: "Recorded Lean and NanoDa verification."
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Collatz Snowman Conjecture",
+    "description": "Positive dyadic factorization, packet fold value one, coverage of positive odd source addresses, distinct packets and four archived reconstructions. The selected comparison also preserves six earlier Boolean-fold and real-accounting declarations. Universal finite Collatz orbit termination is not proved.",
+    "authors": [
+      "Virgil Lee Gattenby"
+    ],
+    "responsible_maintainers": [
+      "Virgil Lee Gattenby"
+    ],
+    "license": "CC-BY-NC-4.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Collatz Snowman Conjecture",
+      "authors": [
+        "Virgil Lee Gattenby"
+      ],
+      "type": "paper",
+      "location": "https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/a093aebd75d628873c5f05e2e9e07b8b7385b9d2/Collatz_Snowman_Conjecture_Paper.pdf",
+      "relationship": "formalizes",
+      "note": "Partial formalization only. The selected theorem statements and explicit assumptions determine the verified scope; the entire source is not certified."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/TRYX-Relay/TRYX-Collatz-Mathic/blob/a093aebd75d628873c5f05e2e9e07b8b7385b9d2/Lean",
+      "relationship": "builds-on",
+      "note": "Preserved proof development at the repair base commit. This repair changes submission metadata and documentation, not theorem bodies."
+    }
+  ],
+  "status": {
+    "scope": "Positive dyadic factorization, packet fold value one, coverage of positive odd source addresses, distinct packets and four archived reconstructions. The selected comparison also preserves six earlier Boolean-fold and real-accounting declarations. Universal finite Collatz orbit termination is not proved. Exactly 11 declarations are selected in Lean/comparator.json."
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "ChatGPT; exact historical model versions not established"
+        ],
+        "framework": "TRYX MATHIC",
+        "tool_setup": "AI-assisted proof development and submission preparation using Lean, Mathlib and Comparator.",
+        "prompting_notes": "Historical prompts, exact division of author and AI proof-writing, and costs are not completely recorded."
+      }
+    ],
+    "notes": "Virgil Lee Gattenby is the author and maintainer. The present agent repair inspected committed theorem statements, configuration, provenance and retained verification records. It does not constitute independent human review."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "notes": "Submission metadata and claim boundaries inspected against committed sources on 2026-12-07; fresh mechanical verification of the repair commit is pending. Historical receipts remain evidence only for their recorded versions."
+  }
+}
